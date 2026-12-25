@@ -4,7 +4,8 @@ import java.util.Scanner;
 public class Bin2DecProject {
     
     public static String bin2Dec(String bin){
-        if ( bin.isEmpty() || bin.length() > 8) return "this is not a 8 binary digit";
+        // the query "bin.length > 8" can also be omitted if you want to calculate a longer binary number
+        if ( bin.isEmpty() || bin.length() > 8) return "Please enter 1 to 8 binary digits";
         
         int decimal = 0;
         
